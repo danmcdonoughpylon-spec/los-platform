@@ -3,7 +3,7 @@ import os
 import requests
 
 SCIENAPTIC_BASE_URL = os.environ.get("SCIENAPTIC_BASE_URL", "https://api.scienaptic.example")
-SCIENAPTIC_API_VERSION = "v1"
+SCIENAPTIC_API_VERSION = "v2"  # v1 sunset by vendor
 
 
 def submit_application(payload: dict) -> dict:

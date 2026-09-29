@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-09-29
+- Upgraded Scienaptic client to API v2 (vendor sunset of v1)
+
 ## 2025-11-03
 - Plaid bank link and transaction pulls
 - Borrower document uploads
