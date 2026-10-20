@@ -51,3 +51,7 @@ def reviewer_queue(reviewer: str):
 
 def columns_for(pipeline: str):
     return PIPELINE_VIEWS[pipeline]
+
+
+def is_valid_pipeline(name: str) -> bool:
+    return name in PIPELINE_VIEWS
